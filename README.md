@@ -128,6 +128,13 @@ const summary = await summarizer.summarize(
 - Implementar batch processing
 - Agregar métricas de rendimiento
 
+## 📖 Documentación Adicional
+
+- **[USAGE.md](./USAGE.md)** - Guía completa para usar las APIs desde extensiones de Chrome
+- Ejemplos de integración con extensiones del navegador
+- Casos de uso prácticos y mejores prácticas
+- Configuración de manifest.json y estructura de archivos
+
 ## 🐛 Troubleshooting
 
 1. **APIs no disponibles**: Verifica que estés en Chrome con el Early Preview Program
